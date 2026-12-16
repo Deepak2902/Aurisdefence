@@ -1,0 +1,9 @@
+
+numpy
+scipy
+librosa
+onnxruntime
+sounddevice
+PySide6
+av
+imageio-ffmpeg
